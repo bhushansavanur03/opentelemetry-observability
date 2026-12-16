@@ -27,3 +27,13 @@ I created an EKS environment and deployed the OpenTelemetry Demo using Helm. I t
 - Explored application traces and service dependencies in Jaeger.
 - Configured Grafana alert rules for service availability and high HTTP request latency.
 - Configured metrics-to-traces correlation to navigate from metrics to corresponding traces.
+
+## 📸 Project Evidence
+
+Screenshots documenting the actual deployment, configuration, and validation of this project.
+
+- [EKS Cluster](project-evidence/01-eks-cluster/)
+- [Kubernetes Pods and Services](project-evidence/02-kubernetes/)
+- [Application Frontend](project-evidence/03-application/)
+- [Grafana Dashboards, Alerts and Trace Correlation](project-evidence/04-grafana/)
+- [Jaeger Distributed Tracing](project-evidence/05-jaeger/)
